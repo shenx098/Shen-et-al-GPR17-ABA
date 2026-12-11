@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+Thumbs.db
+/results*/
+/data/*
+!/data/annotations/
+!/data/annotations/*.csv
+*.h5
+*.rds
+*.Rds
+*.RDS

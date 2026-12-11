@@ -1,0 +1,21 @@
+REAGENT or RESOURCE	SOURCE	IDENTIFIER
+R version 4.4.1	R Core Team	https://www.r-project.org/
+R package Seurat 5.3.0	Hao et al.	https://satijalab.org/seurat/
+R package SeuratObject 5.1.0	Satija Lab	https://satijalab.github.io/seurat-object/
+R package spacexr (original GitHub implementation)	Cable et al.	https://github.com/dmcable/spacexr
+R package sctransform	Hafemeister and Satija	https://github.com/satijalab/sctransform
+R package glmGamPoi	Ahlmann-Eltze and Huber	https://bioconductor.org/packages/glmGamPoi/
+R package clusterProfiler	Wu et al.	https://bioconductor.org/packages/clusterProfiler/
+R package org.Mm.eg.db	Bioconductor	https://bioconductor.org/packages/org.Mm.eg.db/
+R package ggplot2	Wickham	https://ggplot2.tidyverse.org/
+R package ggalluvial	Brunson	https://corybrunson.github.io/ggalluvial/
+R package pheatmap	Kolde	https://cran.r-project.org/package=pheatmap
+R package Rtsne	Krijthe	https://cran.r-project.org/package=Rtsne
+R package uwot	Melville	https://cran.r-project.org/package=uwot
+R package dplyr	Wickham et al.	https://dplyr.tidyverse.org/
+R package tidyr	Wickham et al.	https://tidyr.tidyverse.org/
+R package irlba	Baglama et al.	https://cran.r-project.org/package=irlba
+R package Matrix	Bates et al.	https://cran.r-project.org/package=Matrix
+R package hdf5r	Link	https://cran.r-project.org/package=hdf5r
+R package svglite	Wickham et al.	https://svglite.r-lib.org/
+R package scales	Wickham et al.	https://scales.r-lib.org/
